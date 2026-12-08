@@ -1,0 +1,6 @@
+{
+  "name": "Lélé — Léa Dugardin Voice Assistant",
+  "description": "Multilingual voice assistant for Léa Dugardin, fluent in French, English, Spanish, Portuguese, and Korean.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
